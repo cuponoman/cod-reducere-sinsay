@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Cuvinte cheie: [cupon Sinsay](https://cuponoman.ro/magazin/sinsay), [cod promotional Sinsay](https://cuponoman.ro/magazin/sinsay), [cod reducere Sinsay](https://cuponoman.ro/magazin/sinsay), [voucher Sinsay](https://cuponoman.ro/magazin/sinsay) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod reducere, voucher, cupon, [cod promotional Sinsay](https://cuponoman.ro/magazin/sinsay) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
